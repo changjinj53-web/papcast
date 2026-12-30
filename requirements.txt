@@ -1,0 +1,5 @@
+numpy>=1.26
+scipy>=1.11
+pytest>=8.0
+# optional: PDF text extraction for pre-analysis plans
+pypdf>=4.0

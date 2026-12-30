@@ -1,0 +1,23 @@
+[project]
+name = "papcast"
+version = "0.1.0"
+description = "PAPCast — probabilistic forecasts for social-science RCTs before results are public (AI & Social Science Prediction League, DrivenData)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Changjin Jung" }]
+dependencies = [
+  "numpy>=1.26",
+  "scipy>=1.11",
+]
+
+[project.optional-dependencies]
+pdf = ["pypdf>=4.0"]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+papcast = "papcast.cli:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

@@ -1,0 +1,664 @@
+{
+  "generated_at_kst": "2026-12-30 10:17:01",
+  "elapsed_seconds": 1.42,
+  "seed": 20261230,
+  "n_trials": 120,
+  "n_questions": 486,
+  "n_resolved_questions": 362,
+  "note": "Synthetic mechanics check: the synthetic ground truth is drawn around PAPCast's own prior library and is NOT evidence of real-world skill.",
+  "baseline": "baseline-zero",
+  "table": {
+    "baseline-zero": {
+      "score": 2.0685627616772395,
+      "n_trials": 116,
+      "coverage95": 0.9834254143646409,
+      "coverage50": 0.8674033149171271,
+      "median_abs_error_q50": 0.346621635
+    },
+    "baseline-global": {
+      "score": 1.4895038945967822,
+      "n_trials": 116,
+      "coverage95": 0.9033149171270718,
+      "coverage50": 0.4419889502762431,
+      "median_abs_error_q50": 0.39497877000000003,
+      "vs_baseline": {
+        "baseline": "baseline-zero",
+        "mean_diff": -0.5790588670804565,
+        "ci_lo": -0.711315922073562,
+        "ci_hi": -0.44710526056955474,
+        "p_baseline_better": 0.0
+      }
+    },
+    "papcast-prior": {
+      "score": 1.4252112093414913,
+      "n_trials": 116,
+      "coverage95": 0.9668508287292817,
+      "coverage50": 0.4585635359116022,
+      "median_abs_error_q50": 0.37783710000000004,
+      "vs_baseline": {
+        "baseline": "baseline-zero",
+        "mean_diff": -0.6433515523357471,
+        "ci_lo": -0.7650345923746152,
+        "ci_hi": -0.5197243365204495,
+        "p_baseline_better": 0.0
+      }
+    },
+    "papcast-eb": {
+      "score": 1.4460149832228995,
+      "n_trials": 116,
+      "coverage95": 0.9392265193370166,
+      "coverage50": 0.4143646408839779,
+      "median_abs_error_q50": 0.3783835189342449,
+      "vs_baseline": {
+        "baseline": "baseline-zero",
+        "mean_diff": -0.6225477784543398,
+        "ci_lo": -0.7624542457266165,
+        "ci_hi": -0.47770687230325315,
+        "p_baseline_better": 0.0
+      }
+    }
+  },
+  "reports": {
+    "baseline-zero": {
+      "n_resolved_questions": 362,
+      "n_trials": 116,
+      "n_missing_forecasts": 0,
+      "score": 2.0685627616772395,
+      "coverage": {
+        "cov50": 0.8674033149171271,
+        "cov80": 0.9696132596685083,
+        "cov95": 0.9834254143646409
+      },
+      "median_abs_error_q50": 0.346621635,
+      "mean_abs_error_q50": 2.9043975698666573,
+      "fitted_families": {
+        "normal": 350,
+        "lognormal": 12
+      },
+      "by_scale": {
+        "count": {
+          "score": 2.567498462111545,
+          "n_questions": 5
+        },
+        "currency": {
+          "score": 5.5331679918706795,
+          "n_questions": 55
+        },
+        "index": {
+          "score": 4.168507325883341,
+          "n_questions": 14
+        },
+        "logpoints": {
+          "score": -0.19821257156395022,
+          "n_questions": 32
+        },
+        "pp": {
+          "score": 3.3240452959603077,
+          "n_questions": 103
+        },
+        "proportion": {
+          "score": -0.6065849575791732,
+          "n_questions": 22
+        },
+        "ratio": {
+          "score": 0.48536871602309245,
+          "n_questions": 12
+        },
+        "standardized": {
+          "score": 0.42209192512292865,
+          "n_questions": 119
+        }
+      },
+      "by_domain": {
+        "agriculture": {
+          "score": 2.141015806809263,
+          "n_questions": 53
+        },
+        "consumption": {
+          "score": 1.8996703366898513,
+          "n_questions": 33
+        },
+        "crime": {
+          "score": 1.6694819527859013,
+          "n_questions": 25
+        },
+        "education": {
+          "score": 1.8283170380027984,
+          "n_questions": 19
+        },
+        "empowerment": {
+          "score": 0.6858073798068263,
+          "n_questions": 20
+        },
+        "fertility": {
+          "score": 3.831411914146823,
+          "n_questions": 25
+        },
+        "finance": {
+          "score": 2.088664409373624,
+          "n_questions": 17
+        },
+        "health": {
+          "score": 1.4286530055990372,
+          "n_questions": 8
+        },
+        "income": {
+          "score": 2.585889093977691,
+          "n_questions": 23
+        },
+        "labor": {
+          "score": 1.783680184127074,
+          "n_questions": 21
+        },
+        "mental_health": {
+          "score": 2.9953936459049975,
+          "n_questions": 29
+        },
+        "migration": {
+          "score": 1.887193161197612,
+          "n_questions": 27
+        },
+        "other": {
+          "score": 2.071607646248579,
+          "n_questions": 6
+        },
+        "political": {
+          "score": 1.3242860525249291,
+          "n_questions": 28
+        },
+        "technology": {
+          "score": 1.8335306461537237,
+          "n_questions": 28
+        }
+      }
+    },
+    "baseline-global": {
+      "n_resolved_questions": 362,
+      "n_trials": 116,
+      "n_missing_forecasts": 0,
+      "score": 1.4895038945967822,
+      "coverage": {
+        "cov50": 0.4419889502762431,
+        "cov80": 0.7044198895027625,
+        "cov95": 0.9033149171270718
+      },
+      "median_abs_error_q50": 0.39497877000000003,
+      "mean_abs_error_q50": 2.8491659503231963,
+      "fitted_families": {
+        "t": 350,
+        "lognormal": 12
+      },
+      "by_scale": {
+        "count": {
+          "score": 1.6527953580058035,
+          "n_questions": 5
+        },
+        "currency": {
+          "score": 3.9142167638977585,
+          "n_questions": 55
+        },
+        "index": {
+          "score": 4.5592024324107765,
+          "n_questions": 14
+        },
+        "logpoints": {
+          "score": -0.7550189689587383,
+          "n_questions": 32
+        },
+        "pp": {
+          "score": 2.816367137581664,
+          "n_questions": 103
+        },
+        "proportion": {
+          "score": -1.3368385468756099,
+          "n_questions": 22
+        },
+        "ratio": {
+          "score": -0.3756520037444416,
+          "n_questions": 12
+        },
+        "standardized": {
+          "score": 0.19138153259749327,
+          "n_questions": 119
+        }
+      },
+      "by_domain": {
+        "agriculture": {
+          "score": 2.0294141567247994,
+          "n_questions": 53
+        },
+        "consumption": {
+          "score": 1.2860078600510454,
+          "n_questions": 33
+        },
+        "crime": {
+          "score": 0.797555966969358,
+          "n_questions": 25
+        },
+        "education": {
+          "score": 1.32833126529804,
+          "n_questions": 19
+        },
+        "empowerment": {
+          "score": 0.18516002469364828,
+          "n_questions": 20
+        },
+        "fertility": {
+          "score": 2.681044595311729,
+          "n_questions": 25
+        },
+        "finance": {
+          "score": 1.7323256480709535,
+          "n_questions": 17
+        },
+        "health": {
+          "score": 1.3749794694689048,
+          "n_questions": 8
+        },
+        "income": {
+          "score": 1.9543154014949025,
+          "n_questions": 23
+        },
+        "labor": {
+          "score": 1.1605245732314151,
+          "n_questions": 21
+        },
+        "mental_health": {
+          "score": 2.424755024341538,
+          "n_questions": 29
+        },
+        "migration": {
+          "score": 1.0625910582672753,
+          "n_questions": 27
+        },
+        "other": {
+          "score": 1.1371348238950858,
+          "n_questions": 6
+        },
+        "political": {
+          "score": 0.5275850219942857,
+          "n_questions": 28
+        },
+        "technology": {
+          "score": 1.2320428784556507,
+          "n_questions": 28
+        }
+      }
+    },
+    "papcast-prior": {
+      "n_resolved_questions": 362,
+      "n_trials": 116,
+      "n_missing_forecasts": 0,
+      "score": 1.4252112093414913,
+      "coverage": {
+        "cov50": 0.4585635359116022,
+        "cov80": 0.7596685082872928,
+        "cov95": 0.9668508287292817
+      },
+      "median_abs_error_q50": 0.37783710000000004,
+      "mean_abs_error_q50": 2.8250377002607565,
+      "fitted_families": {
+        "t": 350,
+        "lognormal": 12
+      },
+      "by_scale": {
+        "count": {
+          "score": 1.6642151451244502,
+          "n_questions": 5
+        },
+        "currency": {
+          "score": 3.8888600982574326,
+          "n_questions": 55
+        },
+        "index": {
+          "score": 3.9469208791822483,
+          "n_questions": 14
+        },
+        "logpoints": {
+          "score": -0.7210617482814905,
+          "n_questions": 32
+        },
+        "pp": {
+          "score": 2.791456345602014,
+          "n_questions": 103
+        },
+        "proportion": {
+          "score": -1.350304885888702,
+          "n_questions": 22
+        },
+        "ratio": {
+          "score": -0.4345522269941152,
+          "n_questions": 12
+        },
+        "standardized": {
+          "score": 0.11669369713962381,
+          "n_questions": 119
+        }
+      },
+      "by_domain": {
+        "agriculture": {
+          "score": 1.8177496553453645,
+          "n_questions": 53
+        },
+        "consumption": {
+          "score": 1.259935303416947,
+          "n_questions": 33
+        },
+        "crime": {
+          "score": 0.8255192213739505,
+          "n_questions": 25
+        },
+        "education": {
+          "score": 1.3304176695720975,
+          "n_questions": 19
+        },
+        "empowerment": {
+          "score": 0.20399639343561254,
+          "n_questions": 20
+        },
+        "fertility": {
+          "score": 2.7003438263547523,
+          "n_questions": 25
+        },
+        "finance": {
+          "score": 1.6937589573029221,
+          "n_questions": 17
+        },
+        "health": {
+          "score": 1.2745712790348036,
+          "n_questions": 8
+        },
+        "income": {
+          "score": 1.970691782821925,
+          "n_questions": 23
+        },
+        "labor": {
+          "score": 1.1927594963842272,
+          "n_questions": 21
+        },
+        "mental_health": {
+          "score": 2.250304038336054,
+          "n_questions": 29
+        },
+        "migration": {
+          "score": 0.9776682929021232,
+          "n_questions": 27
+        },
+        "other": {
+          "score": 1.1777547883564925,
+          "n_questions": 6
+        },
+        "political": {
+          "score": 0.4767798555077337,
+          "n_questions": 28
+        },
+        "technology": {
+          "score": 0.9664865669719641,
+          "n_questions": 28
+        }
+      }
+    },
+    "papcast-eb": {
+      "n_resolved_questions": 362,
+      "n_trials": 116,
+      "n_missing_forecasts": 0,
+      "score": 1.4460149832228995,
+      "coverage": {
+        "cov50": 0.4143646408839779,
+        "cov80": 0.712707182320442,
+        "cov95": 0.9392265193370166
+      },
+      "median_abs_error_q50": 0.3783835189342449,
+      "mean_abs_error_q50": 2.842756717599605,
+      "fitted_families": {
+        "t": 350,
+        "lognormal": 12
+      },
+      "by_scale": {
+        "count": {
+          "score": 1.6655004298174039,
+          "n_questions": 5
+        },
+        "currency": {
+          "score": 3.9051239483685176,
+          "n_questions": 55
+        },
+        "index": {
+          "score": 3.9198036907030156,
+          "n_questions": 14
+        },
+        "logpoints": {
+          "score": -0.7479494889317414,
+          "n_questions": 32
+        },
+        "pp": {
+          "score": 2.8029296093797047,
+          "n_questions": 103
+        },
+        "proportion": {
+          "score": -1.3324978096356959,
+          "n_questions": 22
+        },
+        "ratio": {
+          "score": -0.44266749848048564,
+          "n_questions": 12
+        },
+        "standardized": {
+          "score": 0.16620947025429006,
+          "n_questions": 119
+        }
+      },
+      "by_domain": {
+        "agriculture": {
+          "score": 1.856735561623623,
+          "n_questions": 53
+        },
+        "consumption": {
+          "score": 1.2454777349310833,
+          "n_questions": 33
+        },
+        "crime": {
+          "score": 0.8207299693947042,
+          "n_questions": 25
+        },
+        "education": {
+          "score": 1.3295053214781387,
+          "n_questions": 19
+        },
+        "empowerment": {
+          "score": 0.2289647865357733,
+          "n_questions": 20
+        },
+        "fertility": {
+          "score": 2.676279416339064,
+          "n_questions": 25
+        },
+        "finance": {
+          "score": 1.7125144686435758,
+          "n_questions": 17
+        },
+        "health": {
+          "score": 1.6703869560276092,
+          "n_questions": 8
+        },
+        "income": {
+          "score": 1.9721437429715545,
+          "n_questions": 23
+        },
+        "labor": {
+          "score": 1.1889491476523193,
+          "n_questions": 21
+        },
+        "mental_health": {
+          "score": 2.2772093360855785,
+          "n_questions": 29
+        },
+        "migration": {
+          "score": 0.9672054717037893,
+          "n_questions": 27
+        },
+        "other": {
+          "score": 1.1985143205438948,
+          "n_questions": 6
+        },
+        "political": {
+          "score": 0.4671016898149635,
+          "n_questions": 28
+        },
+        "technology": {
+          "score": 0.9531734178399971,
+          "n_questions": 28
+        }
+      }
+    }
+  },
+  "validations": {
+    "baseline-zero": {
+      "ok": true,
+      "n_rows": 486,
+      "n_unique": 486,
+      "n_questions": 486,
+      "errors": [],
+      "warnings": []
+    },
+    "baseline-global": {
+      "ok": true,
+      "n_rows": 486,
+      "n_unique": 486,
+      "n_questions": 486,
+      "errors": [],
+      "warnings": []
+    },
+    "papcast-prior": {
+      "ok": true,
+      "n_rows": 486,
+      "n_unique": 486,
+      "n_questions": 486,
+      "errors": [],
+      "warnings": []
+    },
+    "papcast-eb": {
+      "ok": true,
+      "n_rows": 486,
+      "n_unique": 486,
+      "n_questions": 486,
+      "errors": [],
+      "warnings": []
+    }
+  },
+  "sample_forecasts": [
+    {
+      "question_id": "SYNTH-RCT-0001::Q-00001",
+      "unit": "standard deviation (SD) of the outcome",
+      "outcome": "mobile internet adoption",
+      "treatment_contrast": "community monitoring program vs. control",
+      "scale": "standardized",
+      "outcome_domain": "technology",
+      "interval_95_low": -0.2643234886566578,
+      "median": 0.06300000000000001,
+      "interval_95_high": 0.39032348865665767,
+      "prior_mu": 0.06300000000000001,
+      "prior_sigma": 0.164388,
+      "eb_used": false
+    },
+    {
+      "question_id": "SYNTH-RCT-0001::Q-00002",
+      "unit": "standard deviation (SD) of the outcome",
+      "outcome": "mobile internet adoption",
+      "treatment_contrast": "community monitoring program vs. control",
+      "scale": "standardized",
+      "outcome_domain": "technology",
+      "interval_95_low": -0.4061889143461877,
+      "median": 0.0455175,
+      "interval_95_high": 0.4972239143461875,
+      "prior_mu": 0.0455175,
+      "prior_sigma": 0.22685543999999996,
+      "eb_used": false
+    },
+    {
+      "question_id": "SYNTH-RCT-0001::Q-00003",
+      "unit": "standard deviation (SD) of the outcome",
+      "outcome": "mobile internet adoption",
+      "treatment_contrast": "community monitoring program vs. control",
+      "scale": "standardized",
+      "outcome_domain": "technology",
+      "interval_95_low": -0.2643234886566578,
+      "median": 0.06300000000000001,
+      "interval_95_high": 0.39032348865665767,
+      "prior_mu": 0.06300000000000001,
+      "prior_sigma": 0.164388,
+      "eb_used": false
+    },
+    {
+      "question_id": "SYNTH-RCT-0002::Q-00004",
+      "unit": "index points (0-100)",
+      "outcome": "savings balance",
+      "treatment_contrast": "cash transfer vs. control",
+      "scale": "index",
+      "outcome_domain": "finance",
+      "interval_95_low": -23.409651005179544,
+      "median": 5.213333333333334,
+      "interval_95_high": 33.8363176718462,
+      "prior_mu": 5.213333333333334,
+      "prior_sigma": 14.374999999999998,
+      "eb_used": false
+    },
+    {
+      "question_id": "SYNTH-RCT-0002::Q-00005",
+      "unit": "index points (0-100)",
+      "outcome": "savings balance",
+      "treatment_contrast": "cash transfer vs. control",
+      "scale": "index",
+      "outcome_domain": "finance",
+      "interval_95_low": -19.502904813334727,
+      "median": 6.133333333333334,
+      "interval_95_high": 31.769571480001385,
+      "prior_mu": 6.133333333333334,
+      "prior_sigma": 12.875,
+      "eb_used": false
+    },
+    {
+      "question_id": "SYNTH-RCT-0003::Q-00006",
+      "unit": "days",
+      "outcome": "household consumption per capita",
+      "treatment_contrast": "community health intervention vs. control",
+      "scale": "count",
+      "outcome_domain": "consumption",
+      "interval_95_low": -2.614041749688587,
+      "median": 0.0,
+      "interval_95_high": 2.614041749688586,
+      "prior_mu": 0.0,
+      "prior_sigma": 1.3128208333333335,
+      "eb_used": false
+    },
+    {
+      "question_id": "SYNTH-RCT-0003::Q-00007",
+      "unit": "days",
+      "outcome": "household consumption per capita",
+      "treatment_contrast": "community health intervention vs. control",
+      "scale": "count",
+      "outcome_domain": "consumption",
+      "interval_95_low": -2.4170520108077542,
+      "median": 0.0,
+      "interval_95_high": 2.4170520108077533,
+      "prior_mu": 0.0,
+      "prior_sigma": 1.2138888888888888,
+      "eb_used": false
+    },
+    {
+      "question_id": "SYNTH-RCT-0003::Q-00008",
+      "unit": "days",
+      "outcome": "household consumption per capita",
+      "treatment_contrast": "community health intervention vs. control",
+      "scale": "count",
+      "outcome_domain": "consumption",
+      "interval_95_low": -2.59780546552903,
+      "median": 0.0,
+      "interval_95_high": 2.5978054655290292,
+      "prior_mu": 0.0,
+      "prior_sigma": 1.3046666666666666,
+      "eb_used": false
+    }
+  ],
+  "eb_cells": 119
+}
